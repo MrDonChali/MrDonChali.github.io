@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <link rel="icon" type="image/png" href="logo.png"> 
+  <title>MrDonChali | Armado de PC</title>
+  
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    
+    :root {
+      --primary: #00ff9d;
+      --bg-overlay: rgba(10, 10, 10, 0.88); 
+      --card-bg: rgba(20, 20, 20, 0.95);
+      --text-dim: #b0b0b0;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg-overlay) url('mipc.png') no-repeat center center fixed;
+      background-size: cover;
+      background-blend-mode: darken; 
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+
+    /* HEADER ALINEADO A LA IZQUIERDA */
+    header { 
+      display: flex; 
+      align-items: center; 
+      gap: 25px; 
+      padding-bottom: 50px; 
+      text-align: left; 
+    }
+    
+    .brand-logo {
+      width: 110px; /* Tamaño agrandado */
+      height: auto;
+      filter: drop-shadow(0 0 10px var(--primary));
+      transition: transform 0.3s ease;
+    }
+
+    .brand-logo:hover {
+      transform: scale(1.05);
+    }
+
+    .header-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    h1 { 
+      font-size: 3.5rem; 
+      color: var(--primary); 
+      text-shadow: 0 0 20px rgba(0,255,157,0.3); 
+      line-height: 1.1;
+    }
+
+    .subtitle { 
+      color: var(--text-dim); 
+      font-size: 1.1rem; 
+      margin-top: 5px;
+    }
+
+    /* GRID Y CONTENIDO */
+    .main-grid { display: grid; grid-template-columns: 1fr 320px; gap: 30px; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+    
+    .card { 
+      background: var(--card-bg); 
+      border-radius: 20px; 
+      padding: 25px; 
+      border: 1px solid #333; 
+      transition: 0.3s; 
+      display: flex; 
+      flex-direction: column; 
+    }
+    .card:hover { border-color: var(--primary); transform: translateY(-5px); }
+
+    .img-box { width: 100%; height: 180px; border-radius: 12px; overflow: hidden; margin-bottom: 20px; background: #111; }
+    .img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+    .card h2 { color: var(--primary); margin-bottom: 10px; font-size: 1.4rem; }
+    .card p { color: var(--text-dim); font-size: 0.95rem; margin-bottom: 20px; flex-grow: 1; }
+
+    .btn { 
+      background: var(--primary); 
+      color: #000; 
+      text-decoration: none; 
+      text-align: center; 
+      padding: 12px; 
+      border-radius: 10px; 
+      font-weight: bold; 
+      transition: 0.3s; 
+    }
+    .btn:hover { background: #00cc7a; box-shadow: 0 0 15px rgba(0,255,157,0.4); }
+
+    /* SIDEBAR */
+    .sidebar { background: var(--card-bg); padding: 30px; border-radius: 20px; border: 1px solid #333; height: fit-content; }
+    .sidebar h3 { color: var(--primary); margin-bottom: 20px; }
+    .contact-block { margin-bottom: 20px; }
+    .contact-block label { color: var(--primary); font-size: 0.75rem; font-weight: bold; text-transform: uppercase; display: block; }
+    
+    .badge { 
+      border: 1px dashed var(--primary); 
+      padding: 15px; 
+      text-align: center; 
+      border-radius: 10px; 
+      font-size: 0.85rem; 
+      color: var(--primary);
+      background: rgba(0, 255, 157, 0.05);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) { 
+      .main-grid { grid-template-columns: 1fr; } 
+      header { flex-direction: column; text-align: center; gap: 10px; }
+      .header-text { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <img src="logo.png" alt="Logo MrDonChali" class="brand-logo">
+      <div class="header-text">
+        <h1>MrDonChali</h1>
+        <p class="subtitle">Hardware Enthusiast & System Optimization</p>
+      </div>
+    </header>
+
+    <div class="main-grid">
+      <div class="services">
+        <div class="card">
+          <div class="img-box">
+            <img src="https://assetsio.gnwcdn.com/DSCF8694.jpg?width=1600&height=900&fit=crop&quality=100&format=png&enable=upscale&auto=webp" alt="Build Blanco">
+          </div>
+          <h2>Build Blanco Minimal</h2>
+          <p>Armado profesional con enfoque en estética limpia y gestión de cables avanzada.</p>
+          <a href="https://wa.me/5491138801191" class="btn">CONSULTAR PRESUPUESTO</a>
+        </div>
+
+        <div class="card">
+          <div class="img-box">
+            <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=500" alt="Mantenimiento">
+          </div>
+          <h2>Mantenimiento Pro</h2>
+          <p>Limpieza técnica, cambio de pasta térmica y optimización de temperaturas.</p>
+          <a href="https://wa.me/5491138801191" class="btn">AGENDAR TURNO</a>
+        </div>
+      </div>
+
+      <div class="sidebar">
+        <h3>Contacto</h3>
+        <div class="contact-block">
+          <label>WhatsApp</label>
+          <p>+54 9 11 3880-1191</p>
+        </div>
+        <div class="contact-block">
+          <label>Instagram</label>
+          <p>@mrdonchali</p>
+        </div>
+        <div class="badge">
+          <strong>Aclaración:</strong> NO SOMOS SERVICE, solo armado, limpieza y software (OS, Drivers etc.)
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
